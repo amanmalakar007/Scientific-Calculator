@@ -4,14 +4,14 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
   margin: 0;
 }
 
 .container {
   display: flex;
   background: white;
-  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
   border-radius: 10px;
   overflow: hidden;
 }
@@ -27,7 +27,8 @@ body {
   margin-bottom: 10px;
   font-size: 1.5rem;
   text-align: right;
-  padding: 10px;
+  padding: 10px 10px;
+  box-sizing: border-box;
   border: 2px solid #ddd;
   border-radius: 5px;
 }
@@ -86,14 +87,14 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
   margin: 0;
 }
 
 .container {
   display: flex;
   background: white;
-  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
   border-radius: 10px;
   overflow: hidden;
 }
@@ -134,7 +135,6 @@ button:hover {
   background: #d3d6da;
 }
 
-/* 🧾 History Panel Styling */
 .history-panel {
   width: 200px;
   background: #f8f9fa;
